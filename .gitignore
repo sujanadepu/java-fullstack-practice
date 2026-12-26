@@ -1,0 +1,8 @@
+/bin/
+/out/
+*.class
+/.idea/
+*.iml
+/.settings/
+/.classpath
+/.project
